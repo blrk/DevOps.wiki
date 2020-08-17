@@ -104,6 +104,7 @@ alpine              3.7                 6d1ef012b567        17 months ago
 ```
 docker tag blrk/alpine-git:latest blrk/alpine-git:1.0
 ```
+```
 docker images
 REPOSITORY          TAG                 IMAGE ID            CREATED        
      SIZE
@@ -123,4 +124,26 @@ hello-world         latest              bf756fb1ae65        7 months ago        
 alpine              3.6                 43773d1dba76        17 months ago       4.03MB
 alpine              3.7                 6d1ef012b567        17 months ago       4.21MB
 ```
+### pushing an image to dockerhub
+### login to docker hub
+```
+$ docker login
+Login with your Docker ID to push and pull images from Docker Hub. If you d
+on't have a Docker ID, head over to https://hub.docker.com to create one.
+Username: blrk
+Password: 
+WARNING! Your password will be stored unencrypted in /root/.docker/config.j
+son.
+Configure a credential helper to remove this warning. See
+https://docs.docker.com/engine/reference/commandline/login/#credentials-sto
+re
 
+Login Succeeded
+```
+$ docker push blrk/alpine-git:1.0 
+The push refers to repository [docker.io/blrk/alpine-git]
+d278b7546df3: Pushed 
+50644c29ef5a: Mounted from library/alpine 
+1.0: digest: sha256:15c0b546ad1b4d9e6f756b41ec28991d71ca524a2d61efa6207d746
+cf211505b size: 740
+```
