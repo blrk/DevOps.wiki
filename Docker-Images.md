@@ -18,4 +18,12 @@ $ docker pull alpine:3.7
 $ docker pull alpine:3.8
 $ docker pull alpine:3.9
 ```
-
+```
+$ docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+alpine              3.9                 78a2ce922f86        3 months ago        5.55MB
+alpine              3.8                 c8bccc0af957        6 months ago        4.41MB
+hello-world         latest              bf756fb1ae65        7 months ago        13.3kB
+alpine              3.6                 43773d1dba76        17 months ago       4.03MB
+alpine              3.7                 6d1ef012b567        17 months ago       4.21MB
+```
