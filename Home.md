@@ -6,4 +6,5 @@ Welcome to the DevOps wiki!
 * [Working with Docker images](https://github.com/blrk/DevOps/wiki/Docker-Images)
 * [How to create your own Image in Docker](https://github.com/blrk/DevOps/wiki/Docker-Image---How-to-create-your-own-Image)
 ### Docker Volumes
-[Create and manage docker volumes using CLI](https://github.com/blrk/DevOps/wiki/Create-and-manage-docker-volumes-using-CLI)
+* [Create and manage docker volumes using CLI](https://github.com/blrk/DevOps/wiki/Create-and-manage-docker-volumes-using-CLI)
+
