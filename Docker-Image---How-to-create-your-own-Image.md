@@ -140,6 +140,7 @@ re
 
 Login Succeeded
 ```
+```
 $ docker push blrk/alpine-git:1.0 
 The push refers to repository [docker.io/blrk/alpine-git]
 d278b7546df3: Pushed 
