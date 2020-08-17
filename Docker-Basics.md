@@ -57,6 +57,23 @@ CONTAINER ID        IMAGE               COMMAND             CREATED
 $ docker rm 11c
 11c
 ```
+### Run a command inside a container
+```
+$ docker run -dit --name demo1 alpine sh
+72e951a90186663e3f3401ec158fae38de48ea30d43e62a81c2d771e46fb02dc
+
+$ docker exec -it demo1 ls /
+bin    etc    lib    mnt    proc   run    srv    tmp    var
+dev    home   media  opt    root   sbin   sys    usr
+
+$ docker exec -it demo1 cat /etc/os-release
+NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.12.0
+PRETTY_NAME="Alpine Linux v3.12"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://bugs.alpinelinux.org/"
+```
 
 
 
