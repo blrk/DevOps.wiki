@@ -14,3 +14,49 @@ $ docker ps
 ```
 $ docker inspect bf7
 ```
+### Running container in detached mode
+```
+$ docker run -it -d --name test alpine
+Unable to find image 'alpine:latest' locally
+latest: Pulling from library/alpine
+df20fa9351a1: Pull complete 
+Digest: sha256:185518070891758909c9f839cf4ca393ee977ac378609f700f60a771a2dfe321
+Status: Downloaded newer image for alpine:latest
+11cc3377c6238dc1568191a975385f7ed13e2447b08e56d4772732a2eb14faa3
+```
+### List the running containers
+```
+$ docker ps
+CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
+11cc3377c623        alpine              "/bin/sh"           12 seconds ago      Up 11 seconds                           demo
+```
+### Login into the container
+```
+$ docker attach 11c
+/ # cat /etc/os-release 
+NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.12.0
+PRETTY_NAME="Alpine Linux v3.12"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://bugs.alpinelinux.org/"
+/ # 
+```
+### List running container, all the container and remove a container 
+```
+$ docker ps
+CONTAINER ID        IMAGE               COMMAND             CREATED        
+     STATUS              PORTS               NAMES
+[node1] (local) root@192.168.0.13 ~
+$ docker ps -a
+CONTAINER ID        IMAGE               COMMAND             CREATED        
+     STATUS                          PORTS               NAMES
+11cc3377c623        alpine              "/bin/sh"           2 minutes ago  
+     Exited (0) About a minute ago                       demo
+[node1] (local) root@192.168.0.13 ~
+$ docker rm 11c
+11c
+```
+
+
+
