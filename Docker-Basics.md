@@ -94,6 +94,12 @@ $ docker rm $(docker ps -aq)
 591ca68b2a24
 ```
 ### Remove all the images
-
+```
+$ docker rmi $(docker images -aq)
+Untagged: alpine:latest
+Untagged: alpine@sha256:185518070891758909c9f839cf4ca393ee977ac378609f700f60a771a2dfe321
+Deleted: sha256:a24bb4013296f61e89ba57005a7b3e52274d8edd3ae2077d04395f806b63d83e
+Deleted: sha256:50644c29ef5a27c9a40c393a73ece2479de78325cae7d762ef3cdc19bf42dd0a
+```
 
 
