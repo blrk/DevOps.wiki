@@ -74,6 +74,26 @@ PRETTY_NAME="Alpine Linux v3.12"
 HOME_URL="https://alpinelinux.org/"
 BUG_REPORT_URL="https://bugs.alpinelinux.org/"
 ```
+### checking the status of a container
+```
+$ docker stats demo1
+CONTAINER ID        NAME                CPU %               MEM USAGE / LIM
+IT    MEM %               NET I/O             BLOCK I/O           PIDS
+72e951a90186        demo1               0.00%               4.195MiB / 31.4
+GiB   0.01%               0B / 0B             0B / 0B             1
+```
+### Stop the running container
+```
+$ docker stop demo1
+demo1
+```
+### Remove all the containers
+```
+$ docker rm $(docker ps -aq)
+72e951a90186
+591ca68b2a24
+```
+### Remove all the images
 
 
 
